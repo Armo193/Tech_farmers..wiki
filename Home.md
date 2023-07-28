@@ -11,6 +11,35 @@ Risks:
 The users who are the farmers will need to be  position to access a smartphone, or a laptop and internet to access the website. 
 
 
-![image](https://github.com/Armo193/Tech_farmers./assets/125854118/cdc158a7-2e48-4d77-8b90-9fd454083fd9)
+Assignment 2.
+
+Structural models:
+![model one](https://github.com/Armo193/Tech_farmers./assets/125854118/2c114724-989f-4426-866d-d79924306c66)
 
 
+Class diagrams.
+
+
+![Classdiagram](https://github.com/Armo193/Tech_farmers./assets/125854118/3281212e-4fd4-463b-90f6-30627c25c846)
+
+Behavioral Models.
+
+![Behavioral model](https://github.com/Armo193/Tech_farmers./assets/125854118/f82365fb-4d24-45f7-9209-4dbaece07e87)
+
+
+Data driven Models.
+
+![data driven diagram](https://github.com/Armo193/Tech_farmers./assets/125854118/3badc09b-5105-4b72-9384-26f182cbcd5b)
+
+
+Flow chart for Login.
+![flowchart ](https://github.com/Armo193/Tech_farmers./assets/125854118/9d3a9772-ac00-4790-a39e-c6a99fba3f38)
+
+Use case diagram.
+
+![Use case diagram](https://github.com/Armo193/Tech_farmers./assets/125854118/2bf5d7ea-2dac-4063-8bdb-0309b620bcaf)
+
+
+Sequence diagrams
+
+![Sequence diagram](https://github.com/Armo193/Tech_farmers./assets/125854118/71284061-d997-4e19-91cd-5f9c5f1231d2)
